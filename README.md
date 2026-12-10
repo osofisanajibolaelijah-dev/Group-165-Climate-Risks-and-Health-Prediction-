@@ -1,7 +1,7 @@
 # Climate Risks and Health Outcome Prediction
 
 ## 1. Project Overview
-Climate variability—including extreme temperatures and shifting precipitation patterns—directly impacts public health risks. 
+Climate variability, including extreme temperatures and shifting precipitation patterns, directly impacts public health risks. 
 This project explores meteorological indicators alongside health outcome data to uncover statistically significant environmental patterns and build a predictive model for climate-related health risk
 
 ## 2. Dataset & Methodology
